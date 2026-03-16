@@ -289,3 +289,98 @@ Foldable net cover
 </tr>
 
 </table>
+
+# 4. CONCEPT GENERATION
+
+## CONCEPT DESIGN
+
+<table>
+<tr>
+<th>Serial No.</th>
+<th>Subfunctions</th>
+<th>Concept 1</th>
+<th>Concept 2</th>
+<th>Concept 3</th>
+<th>Concept 4</th>
+<th>Concept 5</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Detect baby crying</td>
+<td>MEMS module</td>
+<td>MEMS module</td>
+<td>MEMS module</td>
+<td>Sound sensor</td>
+<td>Analog sound sensor</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Detect baby movement</td>
+<td>Ultrasonic Sensor (HC-SR04)</td>
+<td>Ultrasonic Sensor (HC-SR04)</td>
+<td>PIR motion sensor</td>
+<td>PIR motion sensor</td>
+<td>Cheap webcam with motion detection software</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Capture baby video</td>
+<td>ESP32-CAM module</td>
+<td>Low-Cost CCTV Module</td>
+<td>ESP32-CAM module</td>
+<td>Low-cost USB webcam</td>
+<td>Raspberry Pi Camera (or clone)</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Swing cradle automatically</td>
+<td>Vibration motor</td>
+<td>Stepper motor (28BYJ-48)</td>
+<td>Servo motor swing</td>
+<td>Small DC motor</td>
+<td>Vibration motor</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Play lullabies</td>
+<td>DFPlayer Mini MP3 module</td>
+<td>Bluetooth speaker</td>
+<td>DFPlayer Mini MP3 module</td>
+<td>Pre-loaded lullaby module</td>
+<td>Bluetooth speaker</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Send alerts to parents</td>
+<td>SMS alert</td>
+<td>Whatsapp chatbot</td>
+<td>Whatsapp chatbot</td>
+<td>SMS alert</td>
+<td>IoT notification system</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Protect baby from insects</td>
+<td>Mosquito net</td>
+<td>Retractable canopy</td>
+<td>Retractable canopy</td>
+<td>Mosquito net</td>
+<td>Transparent protective cover</td>
+</tr>
+
+</table>
+
+<br>
+
+## Activity 2 – Function Tree
+
+<p align="center">
+<img src="images/function_tree.png" width="700">
+</p>
