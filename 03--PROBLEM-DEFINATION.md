@@ -1,14 +1,7 @@
 # 3. PROBLEM DEFINITION
 
 ## NEED STATEMENT
-
-This project aims to design a smart baby monitor integrated with a safety cradle that ensures baby safety, comfort, and efficient monitoring while being user friendly, aesthetically 
-pleasing for newborn babies, portable with wheels, and made from non toxic, sustainable materials, all while remaining budget friendly and practical for everyday use. The design
- must safely support a baby weighing up to 7–8 kg, remain within budget limitations, include portability with wheels, and provide non slip rubber feet for stability. The system 
-should provide instant alerts when the baby cries or shows unusual movement, notify parents through a WhatsApp chatbot, monitor with a sound sensor and camera,
- automatically swing when the baby cries, and play lullabies if unattended for 3 minutes. Additional features include multiple swing speed settings, adjustable music volume, a 
-mosquito protective canopy or net, side pockets to store baby essentials like bottles, pacifiers, or diapers, and an optional pull out diaper changing desk, ensuring the cradle is
- practical, safe, and functional for everyday use by parents.
+Design a Smart Baby Monitoring Cradle
 
 ---
 
@@ -78,3 +71,13 @@ Functionally, the system will detect baby crying using a sound sensor and monito
 ## PROBLEM DEFINITION VERSION 1.3
 
 Develop a budget-friendly smart baby cradle that monitors baby activity using sensors and a camera, automatically swings when crying is detected, plays lullabies, and sends alerts to parents through a WhatsApp chatbot while ensuring safety, portability, and ease of use.
+
+
+##PROBLEM DEFINITION 
+This project aims to design a smart baby monitor integrated with a safety cradle that ensures baby safety, comfort, and efficient monitoring while being user friendly, aesthetically 
+pleasing for newborn babies, portable with wheels, and made from non toxic, sustainable materials, all while remaining budget friendly and practical for everyday use. The design
+ must safely support a baby weighing up to 7–8 kg, remain within budget limitations, include portability with wheels, and provide non slip rubber feet for stability. The system 
+should provide instant alerts when the baby cries or shows unusual movement, notify parents through a WhatsApp chatbot, monitor with a sound sensor and camera,
+ automatically swing when the baby cries, and play lullabies if unattended for 3 minutes. Additional features include multiple swing speed settings, adjustable music volume, a 
+mosquito protective canopy or net, side pockets to store baby essentials like bottles, pacifiers, or diapers, and an optional pull out diaper changing desk, ensuring the cradle is
+ practical, safe, and functional for everyday use by parents.
