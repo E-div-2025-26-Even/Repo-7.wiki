@@ -2,7 +2,13 @@
 
 ## NEED STATEMENT
 
-Design and develop a budget-friendly smart baby monitoring cradle that ensures the safety, comfort, and monitoring of infants. The cradle will use sensors and a camera to detect crying or unusual movement and send alerts to parents through a WhatsApp chatbot. The system will also include automatic swinging and lullaby music to calm the baby. The cradle should be portable with wheels, user-friendly, and made from non-toxic materials suitable for newborns.
+This project aims to design a smart baby monitor integrated with a safety cradle that ensures baby safety, comfort, and efficient monitoring while being user friendly, aesthetically 
+pleasing for newborn babies, portable with wheels, and made from non toxic, sustainable materials, all while remaining budget friendly and practical for everyday use. The design
+ must safely support a baby weighing up to 7–8 kg, remain within budget limitations, include portability with wheels, and provide non slip rubber feet for stability. The system 
+should provide instant alerts when the baby cries or shows unusual movement, notify parents through a WhatsApp chatbot, monitor with a sound sensor and camera,
+ automatically swing when the baby cries, and play lullabies if unattended for 3 minutes. Additional features include multiple swing speed settings, adjustable music volume, a 
+mosquito protective canopy or net, side pockets to store baby essentials like bottles, pacifiers, or diapers, and an optional pull out diaper changing desk, ensuring the cradle is
+ practical, safe, and functional for everyday use by parents.
 
 ---
 
@@ -41,7 +47,7 @@ From the survey conducted, the important requirements for the smart baby cradle 
 
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 
-The main objectives identified from the survey include ensuring baby safety, providing continuous monitoring, and improving ease of use for parents. The cradle should also be aesthetically pleasing, portable with wheels, and constructed using sustainable materials suitable for newborn babies.
+Design and develop a budget-friendly smart baby monitoring cradle that ensures the safety, comfort, and monitoring of infants. The cradle will use sensors and a camera to detect crying or unusual movement and send alerts to parents through a WhatsApp chatbot. The system will also include automatic swinging and lullaby music to calm the baby. The cradle should be portable with wheels, user-friendly, and made from non-toxic materials suitable for newborns.
 
 ---
 
@@ -65,7 +71,7 @@ Design and develop a smart baby cradle capable of detecting baby crying, automat
 
 ## 3.5 ESTABLISH FUNCTIONS
 
-The system should detect baby crying using a sound sensor, monitor baby movement through a camera, and automatically activate the cradle swing mechanism. It should also play lullabies to calm the baby and send notifications to parents through a WhatsApp chatbot.
+Functionally, the system will detect baby crying using a sound sensor and monitor movement using a camera. When crying is detected, the cradle will automatically swing and play lullabies to soothe the baby. If the baby remains unattended, the system will send instant alerts to parents through a WhatsApp chatbot. The cradle will also provide adjustable swing speeds, volume control, a mosquito canopy, and storage space for baby essentials, making it practical for everyday use.
 
 ---
 
