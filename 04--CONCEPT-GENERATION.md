@@ -332,7 +332,7 @@ Foldable net cover
 <td>Low-Cost CCTV Module</td>
 <td>ESP32-CAM module</td>
 <td>Low-cost USB webcam</td>
-<td>Raspberry Pi Camera (or clone)</td>
+<td>ESP32 module(or clone)</td>
 </tr>
 
 <tr>
@@ -342,7 +342,7 @@ Foldable net cover
 <td>Stepper motor (28BYJ-48)</td>
 <td>Servo motor swing</td>
 <td>Small DC motor</td>
-<td>Vibration motor</td>
+<td>Stepper motor</td>
 </tr>
 
 <tr>
