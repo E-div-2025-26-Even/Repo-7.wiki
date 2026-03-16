@@ -135,3 +135,157 @@
 </tr>
 
 </table>
+
+# 4.3 MORPHOLOGICAL CHART
+
+## Activity 3 : Morphological Chart
+
+<table>
+<tr>
+<th>Serial No.</th>
+<th>Subfunctions</th>
+<th>Means 1</th>
+<th>Means 2</th>
+<th>Means 3</th>
+<th>Means 4</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Detect baby crying</td>
+<td align="center">
+<img src="images/sound_sensor.png" width="120"><br>
+Sound sensor
+</td>
+<td align="center">
+<img src="images/mems_module.png" width="120"><br>
+MEMS module
+</td>
+<td align="center">
+<img src="images/analog_sound_sensor.png" width="120"><br>
+Analog sound sensor
+</td>
+<td align="center">—</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Detect baby movement</td>
+<td align="center">
+<img src="images/pir_sensor.png" width="120"><br>
+PIR motion sensor
+</td>
+<td align="center">
+<img src="images/cctv_module.png" width="120"><br>
+Low-Cost CCTV Module
+</td>
+<td align="center">
+<img src="images/webcam_motion.png" width="120"><br>
+Cheap webcam with motion detection
+</td>
+<td align="center">
+<img src="images/ultrasonic_sensor.png" width="120"><br>
+Ultrasonic Sensor (HC-SR04)
+</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Capture baby video</td>
+<td align="center">
+<img src="images/usb_webcam.png" width="120"><br>
+Low-cost USB webcam
+</td>
+<td align="center">
+<img src="images/esp32_cam.png" width="120"><br>
+ESP32-CAM module
+</td>
+<td align="center">
+<img src="images/raspberry_pi_cam.png" width="120"><br>
+Raspberry Pi Camera
+</td>
+<td align="center">—</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Swing cradle automatically</td>
+<td align="center">
+<img src="images/dc_motor.png" width="120"><br>
+DC motor mechanism
+</td>
+<td align="center">
+<img src="images/servo_motor.png" width="120"><br>
+Servo motor swing
+</td>
+<td align="center">
+<img src="images/vibration_motor.png" width="120"><br>
+Vibration motor
+</td>
+<td align="center">
+<img src="images/stepper_motor.png" width="120"><br>
+Stepper motor (28BYJ-48)
+</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Play lullabies</td>
+<td align="center">
+<img src="images/dfplayer.png" width="120"><br>
+DFPlayer Mini MP3 module
+</td>
+<td align="center">
+<img src="images/bluetooth_speaker.png" width="120"><br>
+Bluetooth speaker
+</td>
+<td align="center">
+<img src="images/lullaby_module.png" width="120"><br>
+Pre-loaded lullaby module
+</td>
+<td align="center">
+<img src="images/microcontroller.png" width="120"><br>
+Microcontroller (Arduino / ESP32)
+</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Send alerts to parents</td>
+<td align="center">
+<img src="images/whatsapp_chatbot.png" width="120"><br>
+WhatsApp chatbot
+</td>
+<td align="center">
+<img src="images/sms_alerts.png" width="120"><br>
+SMS alerts
+</td>
+<td align="center">
+<img src="images/iot_notification.png" width="120"><br>
+IoT notification system
+</td>
+<td align="center">—</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Protect baby from insects</td>
+<td align="center">
+<img src="images/retractable_canopy.png" width="120"><br>
+Retractable canopy
+</td>
+<td align="center">
+<img src="images/mosquito_net.png" width="120"><br>
+Mosquito net
+</td>
+<td align="center">
+<img src="images/transparent_cover.png" width="120"><br>
+Transparent protective cover
+</td>
+<td align="center">
+<img src="images/foldable_net.png" width="120"><br>
+Foldable net cover
+</td>
+</tr>
+
+</table>
