@@ -380,7 +380,5 @@ Foldable net cover
 <br>
 
 ## Activity 2 – Function Tree
+<img width="1346" height="548" alt="Screenshot (176)" src="https://github.com/user-attachments/assets/8c770863-b980-4538-9530-2c6f7abaa463" />
 
-<p align="center">
-<img src="images/function_tree.png" width="700">
-</p>
