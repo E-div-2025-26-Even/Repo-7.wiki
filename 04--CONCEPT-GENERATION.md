@@ -380,7 +380,7 @@ Foldable net cover
 <br>
 <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a81f6b11-5cb7-4a26-ac64-6fc82a998365" />
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/100ac5f2-68a5-4a15-8a2d-4b5a14666a52" />
-
+<img width="940" height="1319" alt="image" src="https://github.com/user-attachments/assets/1a9e48e1-e973-4016-aba4-1c62c46f838a" />
 <img width="1577" height="1600" alt="image" src="https://github.com/user-attachments/assets/2fae421b-f9bf-4250-a333-5b87d756bd2e" />
 <img width="806" height="439" alt="image" src="https://github.com/user-attachments/assets/9bf865b0-cb01-48f7-9df5-25515787c4fb" />
 
