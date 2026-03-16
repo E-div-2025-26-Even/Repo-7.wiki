@@ -273,3 +273,221 @@
 </tr>
 
 </table>
+
+# 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+
+## Product Architecture
+
+**Activity (2.1 & 2.2) – 20 mins**
+
+---
+
+## Activity 2.1 : Functional Clustering
+
+<p align="center">
+<img src="images/functional_clustering.png" width="800">
+</p>
+
+### Functional Clusters Identified
+
+**1. Monitoring System**
+- Detect Crying  
+- Detect Movement  
+- Capture Video (Camera)  
+- Send Monitoring Data  
+
+**2. Alerting System**
+- Send Notification  
+- Connect to WhatsApp Chatbot  
+- Provide Instant Alerts  
+
+**3. Comfort System**
+- Detect Crying with Sound Sensor  
+- Start Automatic Swing  
+- Adjust Swing Speed  
+- Play Lullabies  
+
+**4. Safety and Protection System**
+- Provide Mosquito Net / Canopy  
+- Ensure Non-Slip Rubber Feet  
+- Support Baby Weight (7–8 kg)  
+
+**5. Cradle Utility and Design System**
+- Provide Wheels for Portability  
+- Store Baby Essentials (Side Pockets)  
+- Provide Pull-Out Diaper Changing Desk  
+- Use Non-Toxic Sustainable Materials
+
+# 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+
+## Activity 2.2 : Subsystem List
+
+<table>
+<tr>
+<th>SL. No.</th>
+<th>Subsystem</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Detect baby crying</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Detect baby movement</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Swing cradle automatically</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Send alerts to parents</td>
+</tr>
+
+</table>
+
+---
+
+## Activity 3 : Interaction Details (15 mins)
+
+### Subsystem 1
+
+<table>
+<tr>
+<th></th>
+<th>Subsystem 2</th>
+<th>Subsystem 3</th>
+<th>Subsystem 4</th>
+</tr>
+
+<tr>
+<td>Spatial</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+
+<tr>
+<td>Data</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+
+<tr>
+<td>Material</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+
+</table>
+
+---
+
+### Subsystem 2
+
+<table>
+<tr>
+<th></th>
+<th>Subsystem 1</th>
+<th>Subsystem 3</th>
+<th>Subsystem 4</th>
+</tr>
+
+<tr>
+<td>Spatial</td>
+<td>☐</td>
+<td>✔</td>
+<td>☐</td>
+</tr>
+
+<tr>
+<td>Data</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+
+<tr>
+<td>Material</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+
+</table>
+
+---
+
+### Subsystem 3
+
+<table>
+<tr>
+<th></th>
+<th>Subsystem 1</th>
+<th>Subsystem 2</th>
+<th>Subsystem 4</th>
+</tr>
+
+<tr>
+<td>Spatial</td>
+<td>☐</td>
+<td>✔</td>
+<td>☐</td>
+</tr>
+
+<tr>
+<td>Data</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+
+<tr>
+<td>Material</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+
+</table>
+
+---
+
+### Subsystem 4
+
+<table>
+<tr>
+<th></th>
+<th>Subsystem 1</th>
+<th>Subsystem 2</th>
+<th>Subsystem 3</th>
+</tr>
+
+<tr>
+<td>Spatial</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+
+<tr>
+<td>Data</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+
+<tr>
+<td>Material</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+
+</table>
