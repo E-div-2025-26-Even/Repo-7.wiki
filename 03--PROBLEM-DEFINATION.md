@@ -73,7 +73,7 @@ Functionally, the system will detect baby crying using a sound sensor and monito
 Develop a budget-friendly smart baby cradle that monitors baby activity using sensors and a camera, automatically swings when crying is detected, plays lullabies, and sends alerts to parents through a WhatsApp chatbot while ensuring safety, portability, and ease of use.
 
 
-##PROBLEM DEFINITION 
+## PROBLEM DEFINITION 
 This project aims to design a smart baby monitor integrated with a safety cradle that ensures baby safety, comfort, and efficient monitoring while being user friendly, aesthetically 
 pleasing for newborn babies, portable with wheels, and made from non toxic, sustainable materials, all while remaining budget friendly and practical for everyday use. The design
  must safely support a baby weighing up to 7–8 kg, remain within budget limitations, include portability with wheels, and provide non slip rubber feet for stability. The system 
