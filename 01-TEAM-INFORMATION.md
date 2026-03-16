@@ -2,8 +2,8 @@
 
 | Sl.no | Name | SRN | Roll No |
 |------|------|------|------|
-| 1 | Tejaswini Basanagoud Patil | 01FE22BECXXX | XXX |
-| 2 | Member Name 2 | 01FE22BECXXX | XXX |
-| 3 | Member Name 3 | 01FE22BECXXX | XXX |
-| 4 | Member Name 4 | 01FE22BECXXX | XXX |
-| 5 | Member Name 5 | 01FE22BECXXX | XXX |
+| 1 | Tejaswini Patil| 01FE25BCS370 | XXX |
+| 2 | Sadaf Y H | 01FE25BCS175 | XXX |
+| 3 | Radhika M 3 | 01FE25BCS308 | XXX |
+| 4 | Gangadhar S K 4 | 01FE25BCS166 | XXX |
+| 5 | Vinay G S 5 | 01FE25BCS186 | XXX |
