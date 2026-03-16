@@ -1,9 +1,82 @@
-# Gathering Pertinent Information
+# GATHERING PERTINENT INFORMATION  
+### Smart Baby Monitor and Safety Cradle
 
-| Sl.No | Name | Electrical Components | Mechanical Components | Mechanism | Links |
-|------|------|----------------------|----------------------|-----------|------|
-| 1 | Baby cry detection system | Arduino Uno, Sound sensor, Jumper wires, Power supply | Sensor holder, cradle frame | Sound detection mechanism where a microphone sensor detects baby crying and sends signal to Arduino | https://www.youtube.com/watch?v=HmolP5-hqTA |
-| 2 | Smart baby cradle | Arduino Uno, Servo motor, Sound sensor, Bluetooth module | Cradle frame, shaft, cradle support | Automatic cradle swing when baby cries using servo motor | https://www.youtube.com/watch?v=1eScQdEpeMU |
-| 3 | Automatic cradle swing | DC gear motor, Motor driver, Battery, Switch | Cradle frame, shaft, crank linkage | Motor driven rocking mechanism for cradle swinging | https://www.youtube.com/watch?v=3bNXL5mdaV0 |
-| 4 | Baby monitoring system | ESP32-CAM, WiFi module, Power supply | Camera mount, cradle frame | Wireless video monitoring system using camera module | https://www.youtube.com/watch?v=V_SHXfRpyiY |
-| 5 | IoT smart cradle system | Arduino Uno, Sound sensor, DHT11 sensor, Bluetooth module | Cradle frame, motor mount, shaft | IoT-based monitoring system detecting baby cry and environment conditions | https://www.youtube.com/watch?v=3uOPDs38ynE |
+<table>
+<tr>
+<th>Electrical Components</th>
+<th>Mechanical Components</th>
+<th>Mechanism / Working Principle</th>
+<th>Links</th>
+</tr>
+
+<tr>
+<td>Microcontroller (Arduino / ESP32), Camera</td>
+<td>Cradle Frame, Cradle Bed</td>
+<td>Captures live video of the baby and sends the feed to the monitoring system allowing parents to monitor remotely.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>Sound Sensor, Microcontroller</td>
+<td>Cradle Frame, Rocking Mechanism</td>
+<td>Detects baby crying and sends a signal to the controller which activates the rocking mechanism.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>PIR Motion Sensor, Microcontroller</td>
+<td>Cradle Frame, Support Stand</td>
+<td>Detects baby movement and sends signals to the monitoring system for safety alerts.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>DC Motor / Servo Motor, Motor Driver</td>
+<td>Bearings, Rocking Mechanism</td>
+<td>The motor drives the cradle using a rocking mechanism allowing controlled movement.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>WiFi / Bluetooth Module</td>
+<td>Cradle Structure</td>
+<td>Communication module sends monitoring information to the parent's smartphone.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>Power Supply Unit, Voltage Regulator</td>
+<td>Frame Base, Mounting Brackets</td>
+<td>Provides stable electrical energy to electronic components.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>Temperature Sensor, Microcontroller</td>
+<td>Cradle Support</td>
+<td>Monitors surrounding temperature to ensure a comfortable environment for the baby.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>Buzzer / Alarm Module</td>
+<td>Protective Frame</td>
+<td>Produces sound alerts when unusual conditions such as continuous crying or movement are detected.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>LED Indicator, Sensor Circuit</td>
+<td>Sensor Mounting Frame</td>
+<td>LED indicators show system status such as power on, monitoring active, or alert condition.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+<tr>
+<td>Mobile App Interface, WiFi Module</td>
+<td>Cradle Support Stand</td>
+<td>Application interface connects to the monitoring system and allows parents to monitor the baby remotely.</td>
+<td><a href="#">Reference Link</a></td>
+</tr>
+
+</table>
